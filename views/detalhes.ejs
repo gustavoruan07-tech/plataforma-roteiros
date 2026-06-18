@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+
+    <title><%= roteiro.titulo %></title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="/"> Plataforma de Roteiros </a>
+      </div>
+    </nav>
+
+    <div class="container mt-5">
+      <div class="card shadow">
+        <div class="card-body">
+          <h1 class="card-title"><%= roteiro.titulo %></h1>
+
+          <hr />
+
+          <p>
+            <strong>Descrição:</strong><br />
+            <%= roteiro.descricao %>
+          </p>
+
+          <p>
+            <strong>Cidade:</strong>
+            <%= roteiro.cidade %>
+          </p>
+
+          <p>
+            <strong>Categoria:</strong>
+            <%= roteiro.categoria %>
+          </p>
+
+          <p>
+            <strong>Duração:</strong>
+            <%= roteiro.duracao %>
+          </p>
+
+          <p>
+            <strong>Preço Estimado:</strong>
+            R$ <%= roteiro.precoEstimado %>
+          </p>
+
+          <hr />
+
+          <h4>🌤 Clima Atual</h4>
+
+          <p>
+            Temperatura em Fortaleza:
+            <strong><%= temperatura %> °C</strong>
+          </p>
+
+          <hr />
+
+          <a href="/roteiros" class="btn btn-secondary"> Voltar </a>
+
+          <a href="/roteiros/editar/<%= roteiro._id %>" class="btn btn-warning">
+            Editar
+          </a>
+
+          <form
+            action="/roteiros/<%= roteiro._id %>?_method=DELETE"
+            method="POST"
+            style="display: inline"
+          >
+            <button type="submit" class="btn btn-danger">Excluir</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

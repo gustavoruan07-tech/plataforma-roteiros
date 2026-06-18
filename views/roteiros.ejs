@@ -1,0 +1,27 @@
+<div class="container mt-5">
+  <div class="d-flex justify-content-between mb-4">
+    <h1>Roteiros</h1>
+
+    <a href="/roteiros/novo" class="btn btn-success"> Novo Roteiro </a>
+  </div>
+
+  <div class="row">
+    <% roteiros.forEach(roteiro => { %>
+
+    <div class="col-md-4 mb-4">
+      <div class="card">
+        <div class="card-body">
+          <h5><%= roteiro.titulo %></h5>
+
+          <p><%= roteiro.cidade %></p>
+
+          <a href="/roteiros/<%= roteiro._id %>" class="btn btn-primary">
+            Ver Detalhes
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <% }) %>
+  </div>
+</div>
