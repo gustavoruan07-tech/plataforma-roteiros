@@ -1,85 +1,67 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Plataforma de Roteiros</title>
+<%- include("partials/header") %>
 
-    <!-- Bootstrap CSS -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
-      <div class="container">
-        <a class="navbar-brand" href="/">Roteiros & Rolês</a>
-      </div>
-    </nav>
+<div class="container mt-5">
+  <div class="text-center mb-5">
+    <h1>Bem-vindo à Plataforma de Roteiros</h1>
 
-    <!-- Conteúdo principal -->
-    <div class="container mt-5">
-      <div class="text-center">
-        <h1>Bem-vindo à Plataforma de Roteiros</h1>
+    <p class="lead">Descubra passeios, viagens e experiências incríveis.</p>
 
-        <p class="lead">Descubra passeios, viagens e experiências incríveis.</p>
+    <a href="/roteiros" class="btn btn-primary btn-lg"> Ver Roteiros </a>
+  </div>
 
-        <a href="#" class="btn btn-primary"> Ver Roteiros </a>
-      </div>
+  <div class="row">
+    <div class="col-md-4 mb-4">
+      <div class="card shadow h-100">
+        <img
+          src="https://picsum.photos/400/250"
+          class="card-img-top"
+          alt="Fortaleza Histórica"
+        />
 
-      <!-- Cards de exemplo -->
-      <div class="row mt-5">
-        <div class="col-md-4">
-          <div class="card">
-            <img
-              src="https://picsum.photos/400/250"
-              class="card-img-top"
-              alt="Roteiro"
-            />
-            <div class="card-body">
-              <h5 class="card-title">Fortaleza Histórica</h5>
-              <p class="card-text">
-                Conheça os principais pontos históricos da cidade.
-              </p>
-            </div>
-          </div>
-        </div>
+        <div class="card-body">
+          <h5 class="card-title">Fortaleza Histórica</h5>
 
-        <div class="col-md-4">
-          <div class="card">
-            <img
-              src="https://picsum.photos/401/250"
-              class="card-img-top"
-              alt="Roteiro"
-            />
-            <div class="card-body">
-              <h5 class="card-title">Praias do Ceará</h5>
-              <p class="card-text">
-                Um dia explorando as praias mais bonitas da região.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="card">
-            <img
-              src="https://picsum.photos/402/250"
-              class="card-img-top"
-              alt="Roteiro"
-            />
-            <div class="card-body">
-              <h5 class="card-title">Rolê Gastronômico</h5>
-              <p class="card-text">Descubra restaurantes e comidas típicas.</p>
-            </div>
-          </div>
+          <p class="card-text">
+            Conheça os principais pontos históricos da cidade.
+          </p>
         </div>
       </div>
     </div>
 
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-  </body>
-</html>
+    <div class="col-md-4 mb-4">
+      <div class="card shadow h-100">
+        <img
+          src="https://picsum.photos/401/250"
+          class="card-img-top"
+          alt="Praias do Ceará"
+        />
+
+        <div class="card-body">
+          <h5 class="card-title">Praias do Ceará</h5>
+
+          <p class="card-text">
+            Um dia explorando as praias mais bonitas da região.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card shadow h-100">
+        <img
+          src="https://picsum.photos/402/250"
+          class="card-img-top"
+          alt="Rolê Gastronômico"
+        />
+
+        <div class="card-body">
+          <h5 class="card-title">Rolê Gastronômico</h5>
+
+          <p class="card-text">Descubra restaurantes e comidas típicas.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<%- include("partials/footer") %>
